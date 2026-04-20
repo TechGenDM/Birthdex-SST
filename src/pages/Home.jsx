@@ -518,7 +518,7 @@ export default function Home() {
       </div>
 
       {/* ── FOOTER ──────────────────────────────────────────────────────────── */}
-      <footer><p>© Birthdex | SST. Built for End-Term Project 🎂</p></footer>
+      <footer><p>© Birthdex | SST | Built By TechGen_DM 🎂</p></footer>
 
       {/* ── STATS MODAL ───────────────────────────────────────────────────── */}
       <div className={`modal ${showStats ? "" : "hidden"}`} onClick={() => setShowStats(false)}>
